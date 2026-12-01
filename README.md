@@ -54,8 +54,8 @@ from the Mac App Store).
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/Penbork17/money-lens.git
-   cd money-lens
+   git clone https://github.com/Penbork17/money-lens-app.git
+   cd money-lens-app
    ```
 2. Open `MoneyLens.xcodeproj` in Xcode.
 3. At the top of the Xcode window, pick an iPhone simulator (e.g. *iPhone 17
